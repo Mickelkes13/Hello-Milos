@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+<title>YouTube Live Moderator</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🛡️ Live-Chat-Moderator</h1>
+    <div id="authBanner" class="hidden">
+      <p>Du bist noch nicht eingeloggt.</p>
+      <a id="authLink" href="/auth" class="button">Mit YouTube einloggen</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="setup">
+      <label for="videoIdInput">Video-ID des laufenden Livestreams</label>
+      <div class="row">
+        <input id="videoIdInput" type="text" placeholder="z.B. dQw4w9WgXcQ oder ganze URL" />
+        <button id="startBtn">Chat laden</button>
+      </div>
+      <p class="hint">Tipp: Die Video-ID steht in der YouTube-URL hinter <code>watch?v=</code>. Du kannst auch die ganze Link einfügen.</p>
+    </section>
+
+    <section id="chat" class="hidden">
+      <ul id="messageList"></ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

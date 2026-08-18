@@ -1,0 +1,15 @@
+{
+  "name": "youtube-live-moderator",
+  "version": "1.0.0",
+  "description": "Kleines Web-Dashboard zum Live-Moderieren eines YouTube-Live-Chats vom Handy-Browser aus.",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "googleapis": "^140.0.1"
+  }
+}
